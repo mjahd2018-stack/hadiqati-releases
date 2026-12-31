@@ -2,6 +2,9 @@
 
 تطبيق ديني تربوي للأطفال من ٣ إلى ١٠ سنوات: قرآن، أذكار، صلاة، قصص الأنبياء والصحابة، أخلاق، ومزرعة.
 
+## الموقع
+[صفحة اللعبة والتنزيل](https://mjahd2018-stack.github.io/hadiqati-releases/)
+
 ## التنزيل
 افتح [آخر إصدار](https://github.com/mjahd2018-stack/hadiqati-releases/releases/latest) ونزّل ملف `hadiqati.apk`، ثم ثبّته على جوال أندرويد.
 
